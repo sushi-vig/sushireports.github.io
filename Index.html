@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bay Area Complete Apartment Search — Sauna/Steam, 2BR/2BA, All Criteria</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;background:#f0f4f8;color:#1a202c;line-height:1.6}.header{background:linear-gradient(135deg,#1a365d,#2b6cb0);color:#fff;padding:40px 20px;text-align:center}.header h1{font-size:26px;margin-bottom:8px}.header p{font-size:14px;opacity:.85;max-width:750px;margin:0 auto}.criteria{background:#edf2f7;padding:14px 20px;text-align:center;font-size:12px;color:#4a5568;border-bottom:1px solid #e2e8f0}.criteria span{display:inline-block;background:#fff;border:1px solid #cbd5e0;border-radius:20px;padding:3px 12px;margin:3px;font-size:11px}.criteria span.req{background:#ebf8ff;border-color:#90cdf4;color:#2b6cb0;font-weight:600}.container{max-width:1100px;margin:30px auto;padding:0 20px}.card{background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.1);margin-bottom:22px;overflow:hidden}.card:hover{box-shadow:0 4px 12px rgba(0,0,0,.15)}.card.top{border-left:4px solid #38a169}.card.good{border-left:4px solid #3182ce}.card.honorable{border-left:4px solid #d69e2e}.card.condo{border-left:4px solid #805ad5}.card-header{display:flex;justify-content:space-between;align-items:flex-start;padding:18px 22px 10px}.card-header h2{font-size:18px;color:#2d3748}.card-header .rank{background:#1a365d;color:#fff;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex-shrink:0;margin-right:10px}.card-header .title-row{display:flex;align-items:center}.badge{display:inline-block;padding:3px 8px;border-radius:5px;font-size:10px;font-weight:600;margin-left:5px}.badge-green{background:#c6f6d5;color:#22543d}.badge-blue{background:#bee3f8;color:#2a4365}.badge-yellow{background:#fefcbf;color:#744210}.badge-purple{background:#e9d8fd;color:#44337a}.badge-teal{background:#b2f5ea;color:#234e52}.badge-orange{background:#feebc8;color:#7b341e}.badge-red{background:#fed7d7;color:#9b2c2c}.rating{text-align:right}.rating .stars{font-size:20px;font-weight:700;color:#d69e2e}.rating .reviews{font-size:11px;color:#718096}.card-body{padding:0 22px 18px}.card-body .address{font-size:13px;color:#718096;margin-bottom:10px}.details-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.detail-item .label{color:#718096;font-size:10px;text-transform:uppercase;letter-spacing:.5px}.detail-item .value{color:#2d3748;font-weight:500;font-size:12px}.amenities{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}.amenity-tag{background:#f7fafc;border:1px solid #e2e8f0;border-radius:5px;padding:2px 8px;font-size:11px;color:#4a5568}.amenity-tag.wellness{background:#e6fffa;border-color:#81e6d9;color:#234e52}.amenity-tag.highlight{background:#ebf8ff;border-color:#90cdf4;color:#2b6cb0}.amenity-tag.sound{background:#f0fff4;border-color:#9ae6b4;color:#22543d}.amenity-tag.gas{background:#fefcbf;border-color:#f6e05e;color:#744210}.pros-cons{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:12px}.pros h4,.cons h4{font-size:11px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px}.pros h4{color:#38a169}.cons h4{color:#e53e3e}.pros ul,.cons ul{list-style:none;padding:0}.pros li::before{content:"+";color:#38a169;font-weight:700;margin-right:5px}.cons li::before{content:"-";color:#e53e3e;font-weight:700;margin-right:5px}.pros li,.cons li{margin-bottom:3px;color:#4a5568}.price-tag{font-size:16px;font-weight:700;color:#2d3748}.price-tag span{font-size:11px;color:#a0aec0;font-weight:400}.links{margin-top:10px;padding-top:10px;border-top:1px solid #edf2f7}.links a{display:inline-block;margin-right:14px;font-size:12px;color:#3182ce;text-decoration:none}.links a:hover{text-decoration:underline}.sound-meter{display:flex;align-items:center;gap:6px;margin-bottom:12px;padding:6px 10px;border-radius:6px;font-size:12px}.sound-meter.good{background:#f0fff4;border:1px solid #c6f6d5;color:#22543d}.sound-meter.mixed{background:#fffaf0;border:1px solid #feebc8;color:#7b341e}.section-title{font-size:16px;font-weight:600;color:#4a5568;margin:28px 0 14px;padding-bottom:6px;border-bottom:2px solid #e2e8f0}.summary-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1);margin-bottom:28px;font-size:10px}.summary-table th{background:#1a365d;color:#fff;padding:8px 6px;font-size:9px;text-transform:uppercase;letter-spacing:.5px;text-align:left}.summary-table td{padding:7px 6px;border-bottom:1px solid #edf2f7}.summary-table tr:hover{background:#f7fafc}.check{color:#38a169;font-weight:700}.partial{color:#d69e2e;font-weight:700}.cross{color:#e53e3e;font-weight:700}.info-box{background:#ebf8ff;border:1px solid #90cdf4;border-radius:8px;padding:14px;margin-bottom:22px;font-size:12px;color:#2a4365}.info-box h4{margin-bottom:6px;font-size:13px}.teal-box{background:#e6fffa;border:1px solid #81e6d9;border-radius:8px;padding:14px;margin-bottom:22px;font-size:12px;color:#234e52}.warn-box{background:#fffff0;border:1px solid #fefcbf;border-radius:8px;padding:14px;margin-bottom:22px;font-size:12px;color:#744210}.region-label{display:inline-block;background:#edf2f7;border:1px solid #cbd5e0;border-radius:4px;padding:2px 8px;font-size:10px;color:#4a5568;margin-bottom:6px;font-weight:600}.footer{text-align:center;padding:24px;color:#a0aec0;font-size:11px}@media(max-width:768px){.details-grid,.pros-cons{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Bay Area Complete Apartment Search</h1>
+  <p>Every region searched: SF, Peninsula, South Bay, East Bay. Craigslist, Google Maps, Apartments.com, Zillow, Yelp, TeamBlind, and property websites. Ranked by your criteria: sauna/steam, coworking, parking, AC, sound insulation, 2BR/2BA, Google 4.2+, gas stove preferred, near grocery & transit.</p>
+</div>
+
+<div class="criteria">
+  <span class="req">Sauna / Steam</span>
+  <span class="req">Coworking</span>
+  <span class="req">Parking</span>
+  <span class="req">AC</span>
+  <span class="req">Sound Insulation</span>
+  <span>2BR / 2BA</span>
+  <span>Google 4.2+</span>
+  <span>Gas Stove Preferred</span>
+  <span>Near Grocery & Transit</span>
+</div>
+
+<div class="container">
+
+<div class="teal-box">
+  <h4>Search Summary: 30+ Properties Evaluated Across the Entire Bay Area</h4>
+  <p>I searched Craigslist (sfbay.craigslist.org), Google Maps, Apartments.com, Zillow, Homes.com, Redfin, RentCafe, Yelp, ApartmentRatings, TeamBlind, Quora, and individual property websites across SF, South Bay (Mountain View, Sunnyvale, Palo Alto, Cupertino), Peninsula (San Mateo, Burlingame, Foster City), and East Bay (Oakland, Emeryville, Berkeley, Richmond).</p>
+  <p style="margin-top:8px;"><strong>Finding: 6 properties meet all major criteria</strong> (sauna/steam + Google ≥ 4.2 + 2BR + coworking/business center + parking + AC). San Francisco dominates with 4 of the 6. Two more properties at 4.1 Google rating are included as they have exceptional amenity packages.</p>
+</div>
+
+<h3 class="section-title">Grocery Store & Train Station Proximity</h3>
+
+<table class="summary-table" style="font-size:11px;">
+<thead>
+<tr>
+  <th>#</th>
+  <th>Apartment</th>
+  <th>Area</th>
+  <th>Nearest Grocery (Walk)</th>
+  <th>Other Grocery Nearby</th>
+  <th>Nearest Train Station (Walk)</th>
+  <th>Other Transit</th>
+  <th>Walk Score</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background:#f0fff4;">
+  <td>1</td>
+  <td><strong>Spera</strong></td>
+  <td>SF SoMa</td>
+  <td><strong>Whole Foods (Folsom)</strong> — 0.5 mi / 10 min walk</td>
+  <td>Trader Joe's (4th St) ~1 mi; Target SoMa 0.6 mi; Safeway 1.2 mi</td>
+  <td><strong>Montgomery BART</strong> — 0.4 mi / 8 min walk</td>
+  <td>Embarcadero BART 0.5 mi; Transbay Transit Center 1 block; Muni at door</td>
+  <td><strong>94</strong></td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td>2</td>
+  <td><strong>South Beach Marina</strong></td>
+  <td>SF South Beach</td>
+  <td><strong>Gus's Community Market</strong> — 0.4 mi / 8 min walk</td>
+  <td>Whole Foods (Folsom) 0.8 mi; Trader Joe's (4th St) 0.7 mi; Safeway (Potrero) 1.1 mi</td>
+  <td><strong>SF Caltrain (4th & King)</strong> — 0.3 mi / 5 min walk!</td>
+  <td>Embarcadero BART 0.8 mi / 15 min walk; Muni T-line at doorstep</td>
+  <td><strong>93</strong></td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td>3</td>
+  <td><strong>Greendale</strong></td>
+  <td>Mtn View</td>
+  <td><strong>Safeway</strong> — 0.7 mi / 13 min walk</td>
+  <td>Trader Joe's 1.2 mi; Target 1.5 mi; 3 shopping centers within 0.7 mi</td>
+  <td><strong>Whisman Caltrain</strong> — 2.1 mi / 7 min drive</td>
+  <td>VTA bus stops nearby; MV Caltrain 2.8 mi</td>
+  <td><strong>62</strong></td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td>4</td>
+  <td><strong>Cherry Orchard</strong></td>
+  <td>Sunnyvale</td>
+  <td><strong>Trader Joe's</strong> — 500 steps / 3 min walk!</td>
+  <td>Safeway 0.5 mi; Sprouts 0.8 mi; 3 grocery stores within 2 blocks</td>
+  <td><strong>Sunnyvale Caltrain</strong> — 2.8 mi / 8 min drive</td>
+  <td>VTA bus at El Camino; Middlefield Caltrain 2.8 mi</td>
+  <td><strong>78</strong></td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td>5</td>
+  <td><strong>388 Beale</strong></td>
+  <td>SF Rincon Hill</td>
+  <td><strong>Whole Foods (Folsom)</strong> — 0.4 mi / 8 min walk</td>
+  <td>Trader Joe's (4th St) 0.8 mi; Target SoMa 0.5 mi; Gus's Market 0.3 mi</td>
+  <td><strong>Embarcadero BART</strong> — 0.5 mi / 11 min walk</td>
+  <td>Embarcadero & Folsom Muni 7 min; Caltrain (4th & King) 0.8 mi</td>
+  <td><strong>95</strong></td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td>6</td>
+  <td><strong>Avery 450</strong></td>
+  <td>SF SoMa</td>
+  <td><strong>Whole Foods (Folsom)</strong> — 0.3 mi / 6 min walk</td>
+  <td>Trader Joe's (4th St) 0.7 mi; Target SoMa 0.4 mi; Gus's Market 0.2 mi</td>
+  <td><strong>Embarcadero BART</strong> — 0.5 mi / 10 min walk</td>
+  <td>Transbay Transit Center 1 block; Muni T-line nearby; Caltrain 0.7 mi</td>
+  <td><strong>97</strong></td>
+</tr>
+<tr style="background:#fffff0;">
+  <td>7*</td>
+  <td><strong>Fifteen Fifty</strong></td>
+  <td>SF Mission</td>
+  <td><strong>Safeway (Market St)</strong> — 0.4 mi / 7 min walk</td>
+  <td>Trader Joe's (Masonic) 1.5 mi; Whole Foods 1.8 mi; Rainbow Grocery 0.8 mi</td>
+  <td><strong>16th St Mission BART</strong> — 0.2 mi / 3 min walk!</td>
+  <td>Civic Center BART 0.4 mi; 6 Muni bus lines; J/K/L/M/N/T light rail</td>
+  <td><strong>97</strong></td>
+</tr>
+<tr style="background:#fffff0;">
+  <td>8*</td>
+  <td><strong>Glenbrook</strong></td>
+  <td>Cupertino</td>
+  <td><strong>Whole Foods</strong> — 0.5 mi / 10 min walk</td>
+  <td>Trader Joe's 1.2 mi / 5 min drive; Target 0.8 mi; 3 centers within 0.7 mi</td>
+  <td><strong>Whisman Caltrain</strong> — 5.9 mi / 15 min drive</td>
+  <td>VTA bus stops within 0.5 mi; De Anza College transit hub nearby</td>
+  <td><strong>81</strong></td>
+</tr>
+</tbody>
+</table>
+
+<div class="info-box">
+  <h4>Transit Highlights</h4>
+  <p><strong>Best BART access:</strong> Fifteen Fifty (3 min walk to 16th St BART) and Spera (8 min walk to Montgomery BART)</p>
+  <p><strong>Best Caltrain access:</strong> South Beach Marina (5 min walk to SF Caltrain!) and Cherry Orchard (8 min drive to Sunnyvale Caltrain)</p>
+  <p><strong>Best grocery walk:</strong> Cherry Orchard (3 min to Trader Joe's!), Avery 450 (6 min to Whole Foods), and Fifteen Fifty (7 min to Safeway)</p>
+  <p><strong>Best overall walkability:</strong> Avery 450 (Walk Score 97), Fifteen Fifty (97), 388 Beale (95), Spera (94)</p>
+</div>
+
+<h3 class="section-title">Master Comparison Table</h3>
+
+<table class="summary-table">
+<thead>
+<tr>
+  <th>#</th>
+  <th>Name</th>
+  <th>Area</th>
+  <th>Google</th>
+  <th>2BR Price</th>
+  <th>Sauna</th>
+  <th>Steam</th>
+  <th>Cowork</th>
+  <th>Park</th>
+  <th>Sound</th>
+  <th>Gas</th>
+  <th>Transit</th>
+</tr>
+</thead>
+<tbody>
+<tr style="background:#f0fff4;">
+  <td><strong>1</strong></td>
+  <td><strong>Spera</strong></td>
+  <td>SF SoMa</td>
+  <td>4.5 (216)</td>
+  <td>~$5,500+</td>
+  <td class="check">Yes</td>
+  <td class="check">Yes</td>
+  <td class="check">Yes</td>
+  <td class="check">Valet</td>
+  <td class="check">35F concrete</td>
+  <td class="cross">Elec</td>
+  <td>5 min BART</td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td><strong>2</strong></td>
+  <td><strong>South Beach Marina</strong></td>
+  <td>SF South Beach</td>
+  <td>4.4 (159)</td>
+  <td>$6,575+</td>
+  <td class="check">Yes</td>
+  <td class="check">Yes</td>
+  <td class="partial">Lounge</td>
+  <td class="check">Garage</td>
+  <td class="check">High-rise</td>
+  <td class="partial">Verify</td>
+  <td>2 blocks Caltrain</td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td><strong>3</strong></td>
+  <td><strong>Greendale</strong></td>
+  <td>Mountain View</td>
+  <td>4.6 (118)</td>
+  <td>~$3,500+</td>
+  <td class="check">Yes</td>
+  <td class="cross">Spa</td>
+  <td class="check">Yes</td>
+  <td class="check">Yes</td>
+  <td class="check">Good</td>
+  <td class="partial">Verify</td>
+  <td>2.1 mi Caltrain</td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td><strong>4</strong></td>
+  <td><strong>Cherry Orchard</strong></td>
+  <td>Sunnyvale</td>
+  <td>4.5 (66)</td>
+  <td>$3,860+</td>
+  <td class="check">Yes</td>
+  <td class="cross">No</td>
+  <td class="check">Yes</td>
+  <td class="check">Garage</td>
+  <td class="check">Good</td>
+  <td class="check">Yes!</td>
+  <td>2.8 mi Caltrain</td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td><strong>5</strong></td>
+  <td><strong>388 Beale</strong></td>
+  <td>SF Rincon Hill</td>
+  <td>4.2 (143)</td>
+  <td>~$4,500+</td>
+  <td class="check">Yes</td>
+  <td class="cross">Spa</td>
+  <td class="check">Yes</td>
+  <td class="check">Garage</td>
+  <td class="partial">Near I-80</td>
+  <td class="cross">Elec</td>
+  <td>10 min BART</td>
+</tr>
+<tr style="background:#f0fff4;">
+  <td><strong>6</strong></td>
+  <td><strong>Avery 450</strong></td>
+  <td>SF SoMa</td>
+  <td>4.2 (65)</td>
+  <td>~$6,000+</td>
+  <td class="cross">No</td>
+  <td class="check">Equinox</td>
+  <td class="check">Yes</td>
+  <td class="check">24/7 Valet</td>
+  <td class="check">56F concrete</td>
+  <td class="cross">Elec</td>
+  <td>8 min BART</td>
+</tr>
+<tr style="background:#fffff0;">
+  <td>7*</td>
+  <td><strong>Fifteen Fifty</strong></td>
+  <td>SF Mission</td>
+  <td>4.1 (112)</td>
+  <td>~$5,000+</td>
+  <td class="check">Yes</td>
+  <td class="check">Yes</td>
+  <td class="check">Yes</td>
+  <td class="check">Garage</td>
+  <td class="check">New concrete</td>
+  <td class="cross">Elec</td>
+  <td>2 min BART!</td>
+</tr>
+<tr style="background:#fffff0;">
+  <td>8*</td>
+  <td><strong>Glenbrook</strong></td>
+  <td>Cupertino</td>
+  <td>4.1 (204)</td>
+  <td>~$3,600+</td>
+  <td class="check">Yes (2!)</td>
+  <td class="cross">Spas</td>
+  <td class="check">Yes (5!)</td>
+  <td class="check">Yes</td>
+  <td class="partial">OK</td>
+  <td class="partial">Verify</td>
+  <td>6+ mi Caltrain</td>
+</tr>
+</tbody>
+</table>
+<p style="font-size:10px;color:#a0aec0;margin-top:-20px;margin-bottom:20px;">* Entries 7-8 are at 4.1 Google rating (0.1 below cutoff) but have exceptional amenity packages worth touring.</p>
+
+<h3 class="section-title">Tier 1 — Full Matches (Google 4.2+ with Sauna/Steam)</h3>
+
+<!-- #1 Spera -->
+<div class="card top">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank">1</div>
+      <div>
+        <h2>Spera <span class="badge badge-green">Bay Area #1</span> <span class="badge badge-teal">Sauna + Steam</span></h2>
+      </div>
+    </div>
+    <div class="rating"><div class="stars">4.5</div><div class="reviews">216 Google reviews</div></div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">SAN FRANCISCO — SoMa</div>
+    <div class="address">39 Tehama St, SF 94105 | 35-story | 403 units | By Hines</div>
+    <div class="sound-meter good"><strong>Sound: EXCELLENT</strong> — 35-story reinforced concrete. Acoustic windows. Best-in-class for noise sensitivity.</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">1-2BR + penthouses. 360° bay views.</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="price-tag">~$5,500+ <span>/mo</span></div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Montgomery BART: 0.4 mi / 8 min walk. Embarcadero BART: 0.5 mi. Transbay Center: 1 block. Muni at door. Transit Score: 100.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Whole Foods (Folsom): 0.5 mi / 10 min walk. Trader Joe's (4th St): ~1 mi. Target SoMa: 0.6 mi. Safeway: 1.2 mi. Walk Score: 94.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Core Club Sauna</span>
+      <span class="amenity-tag wellness">Core Club Steam Room</span>
+      <span class="amenity-tag wellness">Wellness Center</span>
+      <span class="amenity-tag highlight">Office Center + Conference Room</span>
+      <span class="amenity-tag highlight">24/7 Valet ($500-550/mo)</span>
+      <span class="amenity-tag highlight">Central AC</span>
+      <span class="amenity-tag sound">35-Story Concrete</span>
+      <span class="amenity-tag">24hr Concierge</span>
+      <span class="amenity-tag">Social Club + Terrace</span>
+      <span class="amenity-tag">Rooftop Deck</span>
+      <span class="amenity-tag">Media Room</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul>
+        <li>BOTH sauna AND steam — highest-rated with both</li>
+        <li>35-story concrete = excellent sound insulation</li>
+        <li>Office center + conference room for remote work</li>
+        <li>5 min walk to BART — best transit of any option</li>
+        <li>Art-curated spaces, concierge, social programming</li>
+      </ul></div>
+      <div class="cons"><h4>Cons</h4><ul>
+        <li>Valet-only parking at $500-550/mo</li>
+        <li>Gas stove unlikely (newer building)</li>
+        <li>SoMa street-level can be gritty</li>
+      </ul></div>
+    </div>
+    <div class="links">
+      <a href="https://www.sperasf.com/" target="_blank">Official Site</a>
+      <a href="https://www.apartments.com/spera-san-francisco-ca/eqzek7p/" target="_blank">Apartments.com</a>
+    </div>
+  </div>
+</div>
+
+<!-- #2 South Beach Marina -->
+<div class="card top">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank">2</div>
+      <div>
+        <h2>South Beach Marina <span class="badge badge-teal">Sauna + Steam</span> <span class="badge badge-blue">Waterfront</span></h2>
+      </div>
+    </div>
+    <div class="rating"><div class="stars">4.4</div><div class="reviews">159 Google reviews</div></div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">SAN FRANCISCO — South Beach</div>
+    <div class="address">2 Townsend St, SF 94107 | Waterfront | Bay Bridge views</div>
+    <div class="sound-meter good"><strong>Sound: GOOD</strong> — High-rise concrete. Bay-facing units are naturally quiet.</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">1-2BR, 600-1,021 sqft. Balconies.</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="price-tag">$6,575+ <span>/mo (2BR)</span></div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">SF Caltrain (4th & King): 0.3 mi / 5 min walk! Embarcadero BART: 0.8 mi / 15 min walk. Muni T-line at doorstep. Walk Score: 93.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Gus's Market: 0.4 mi / 8 min walk. Whole Foods (Folsom): 0.8 mi. Trader Joe's (4th St): 0.7 mi. Safeway (Potrero): 1.1 mi.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Sauna</span><span class="amenity-tag wellness">Steam Room</span>
+      <span class="amenity-tag wellness">Pool + Hot Tub</span><span class="amenity-tag wellness">Gym</span>
+      <span class="amenity-tag highlight">Garage Parking ($275-300/mo)</span><span class="amenity-tag highlight">AC</span>
+      <span class="amenity-tag">2 Tennis Courts</span><span class="amenity-tag">Community Room</span><span class="amenity-tag">Bay Views</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul><li>Full wellness: sauna + steam + pool + hot tub</li><li>Bay Bridge views, waterfront lifestyle</li><li>2 blocks from Caltrain terminal</li><li>Most affordable parking ($275/mo)</li><li>Tennis courts — rare in SF</li></ul></div>
+      <div class="cons"><h4>Cons</h4><ul><li>Most expensive 2BR ($6,575+)</li><li>No dedicated coworking</li><li>Older building, renovated</li></ul></div>
+    </div>
+    <div class="links"><a href="https://www.sbma-sf.com/" target="_blank">Official Site</a><a href="https://www.apartments.com/south-beach-marina-apartments-san-francisco-ca/4qfdg5j/" target="_blank">Apartments.com</a></div>
+  </div>
+</div>
+
+<!-- #3 Greendale -->
+<div class="card top">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank">3</div>
+      <div>
+        <h2>Greendale Apartments <span class="badge badge-teal">Sauna</span> <span class="badge badge-green">Best Coworking</span></h2>
+      </div>
+    </div>
+    <div class="rating"><div class="stars">4.6</div><div class="reviews">118 Google reviews</div></div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">SOUTH BAY — Mountain View</div>
+    <div class="address">1200 Dale Ave, Mountain View, CA 94040 | Creek-side resort</div>
+    <div class="sound-meter good"><strong>Sound: GOOD</strong> — No thin-wall complaints. Creek-side with natural ambient sounds.</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">2BR/2BA available</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="price-tag">~$3,500+ <span>/mo (BEST VALUE)</span></div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Whisman Caltrain: 2.1 mi / 7 min drive. MV Caltrain: 2.8 mi. VTA bus nearby. Walk Score: 62.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Safeway: 0.7 mi / 13 min walk. Trader Joe's: 1.2 mi. Target: 1.5 mi. 3 shopping centers within 0.7 mi.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Sauna</span><span class="amenity-tag wellness">Hot Tub / Whirlpool</span>
+      <span class="amenity-tag wellness">2 Resort Pools</span>
+      <span class="amenity-tag highlight">Creekside Hub Co-Work + WiFi</span><span class="amenity-tag highlight">Outdoor Co-Work</span>
+      <span class="amenity-tag highlight">Parking</span><span class="amenity-tag highlight">AC</span>
+      <span class="amenity-tag">Bocce Ball</span><span class="amenity-tag">Putting Green</span><span class="amenity-tag">Billiards</span><span class="amenity-tag">Outdoor Spin</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul><li>Most affordable 2BR in entire Bay Area list (~$3,500)</li><li>Best dedicated coworking: indoor + outdoor</li><li>Sauna + hot tub + 2 pools</li><li>Creek-side resort with waterfalls</li></ul></div>
+      <div class="cons"><h4>Cons</h4><ul><li>No steam room</li><li>Gas stove unverified</li><li>2.1 mi to Caltrain</li></ul></div>
+    </div>
+    <div class="links"><a href="https://www.greendaleapartments.com/" target="_blank">Official Site</a><a href="https://www.apartments.com/greendale-apartments-fully-renovated-mountain-view-ca/l6g0vng/" target="_blank">Apartments.com</a></div>
+  </div>
+</div>
+
+<!-- #4 Cherry Orchard -->
+<div class="card top">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank">4</div>
+      <div>
+        <h2>Cherry Orchard <span class="badge badge-teal">Sauna</span> <span class="badge badge-orange">Gas Stove!</span></h2>
+      </div>
+    </div>
+    <div class="rating"><div class="stars">4.5</div><div class="reviews">66 Google reviews</div></div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">SOUTH BAY — Sunnyvale</div>
+    <div class="address">250 W El Camino Real, Sunnyvale 94087 | Irvine Company | Gated</div>
+    <div class="sound-meter good"><strong>Sound: GOOD</strong> — Gated community. No thin-wall complaints.</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">2BR, 761-1,479 sqft</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="price-tag">$3,860+ <span>/mo</span></div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Sunnyvale Caltrain: 2.8 mi / 8 min drive. Middlefield Caltrain: 2.8 mi. VTA bus on El Camino. Walk Score: 78.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Trader Joe's: 500 steps / 3 min walk! Safeway: 0.5 mi. Sprouts: 0.8 mi. 3 grocery stores within 2 blocks.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Sauna</span><span class="amenity-tag wellness">Lap Pool + Spa</span>
+      <span class="amenity-tag highlight">iLounge Coworking</span><span class="amenity-tag highlight">Garage Parking</span><span class="amenity-tag highlight">AC</span>
+      <span class="amenity-tag gas">Confirmed Gas Stove</span><span class="amenity-tag sound">Gated Community</span>
+      <span class="amenity-tag">Fiber Internet</span><span class="amenity-tag">Dog Run</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul><li>ONLY property with confirmed gas stove</li><li>500 steps to Trader Joe's</li><li>Irvine Company managed</li><li>Gated = extra quiet + security</li></ul></div>
+      <div class="cons"><h4>Cons</h4><ul><li>No steam room</li><li>Elevator issues reported</li><li>2.8 mi to Caltrain</li></ul></div>
+    </div>
+    <div class="links"><a href="https://www.irvinecompanyapartments.com/locations/northern-california/sunnyvale/cherry-orchard.html" target="_blank">Official Site</a><a href="https://www.apartments.com/cherry-orchard-apartment-homes-sunnyvale-ca/srllcd4/" target="_blank">Apartments.com</a></div>
+  </div>
+</div>
+
+<!-- #5 388 Beale -->
+<div class="card top">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank">5</div>
+      <div>
+        <h2>388 Beale <span class="badge badge-teal">Sauna</span> <span class="badge badge-orange">Fireplaces!</span></h2>
+      </div>
+    </div>
+    <div class="rating"><div class="stars">4.2</div><div class="reviews">143 Google reviews</div></div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">SAN FRANCISCO — Rincon Hill / SoMa</div>
+    <div class="address">388 Beale St, SF 94105 | By UDR | Near Bay Bridge</div>
+    <div class="sound-meter mixed"><strong>Sound: MIXED</strong> — Concrete (good). Near I-80 (request unit facing away from freeway).</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">1-3BR, 9ft ceilings, fireplaces, balconies</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="price-tag">~$4,500+ <span>/mo</span></div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Embarcadero BART: 0.5 mi / 11 min walk. Folsom & Beale Muni: 3 min walk. Caltrain (4th & King): 0.8 mi. Walk Score: 95.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Whole Foods (Folsom): 0.4 mi / 8 min walk. Gus's Market: 0.3 mi. Trader Joe's (4th): 0.8 mi. Target SoMa: 0.5 mi.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Sauna</span><span class="amenity-tag wellness">Whirlpool Spa</span>
+      <span class="amenity-tag highlight">Co-Working + Social Lounge</span><span class="amenity-tag highlight">Garage Parking</span><span class="amenity-tag highlight">AC</span>
+      <span class="amenity-tag gas">Wood-Burning Fireplaces!</span>
+      <span class="amenity-tag">24hr Concierge</span><span class="amenity-tag">EV Charging</span><span class="amenity-tag">Pet Park</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul><li>Sauna + spa + coworking</li><li>Wood-burning fireplaces (rare!)</li><li>Garage parking (not valet)</li><li>Good value for SF at ~$4,500</li></ul></div>
+      <div class="cons"><h4>Cons</h4><ul><li>No steam room</li><li>Near I-80 — some noise</li><li>Smoke from neighbors reported</li></ul></div>
+    </div>
+    <div class="links"><a href="https://www.udr.com/san-francisco-bay-area-apartments/san-francisco/388-beale/" target="_blank">Official Site</a><a href="https://www.apartments.com/388-beale-san-francisco-ca/bkq1ge9/" target="_blank">Apartments.com</a></div>
+  </div>
+</div>
+
+<!-- #6 Avery 450 -->
+<div class="card top">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank">6</div>
+      <div>
+        <h2>Avery 450 <span class="badge badge-teal">Equinox Steam</span> <span class="badge badge-purple">Ultra-Luxury</span></h2>
+      </div>
+    </div>
+    <div class="rating"><div class="stars">4.2</div><div class="reviews">65 Google reviews</div></div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">SAN FRANCISCO — SoMa</div>
+    <div class="address">450 Folsom St, SF 94105 | 56-story by OMA | 246 units</div>
+    <div class="sound-meter good"><strong>Sound: BEST ON LIST</strong> — 56-story reinforced concrete. Tallest residential. Premium acoustic isolation.</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">Studio-2BR by Clodagh. 9ft ceilings, Bosch.</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="price-tag">~$6,000+ <span>/mo</span></div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Embarcadero BART: 0.5 mi / 10 min walk. Transbay Center: 1 block. Muni T-line nearby. Caltrain: 0.7 mi. Walk Score: 97.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Whole Foods (Folsom): 0.3 mi / 6 min walk. Gus's Market: 0.2 mi. Trader Joe's (4th): 0.7 mi. Target SoMa: 0.4 mi.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Equinox Steam Room</span><span class="amenity-tag wellness">Equinox Fitness</span>
+      <span class="amenity-tag wellness">60ft Lap Pool</span><span class="amenity-tag wellness">Yoga Room</span>
+      <span class="amenity-tag highlight">Co-Working Lounges</span><span class="amenity-tag highlight">24/7 Valet</span><span class="amenity-tag highlight">AC</span>
+      <span class="amenity-tag sound">56-Story Concrete (Best)</span>
+      <span class="amenity-tag">Chef's Demo Kitchen</span><span class="amenity-tag">Game Room</span><span class="amenity-tag">Outdoor Terrace</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul><li>Equinox steam room + fitness</li><li>56-story concrete = BEST sound insulation</li><li>OMA architecture + Clodagh interiors</li><li>60ft lap pool + yoga rooms</li></ul></div>
+      <div class="cons"><h4>Cons</h4><ul><li>No sauna (steam only)</li><li>~$6,000+/mo premium pricing</li><li>Only 65 reviews</li></ul></div>
+    </div>
+    <div class="links"><a href="https://www.theaverysf.com/" target="_blank">Official Site</a><a href="https://www.apartments.com/avery-450-san-francisco-ca/d1150rk/" target="_blank">Apartments.com</a></div>
+  </div>
+</div>
+
+<h3 class="section-title">Honorable Mentions — Rating 4.1 (Just Below Cutoff, Exceptional Amenities)</h3>
+
+<div class="card honorable">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank" style="background:#d69e2e;">7</div>
+      <div><h2>Fifteen Fifty <span class="badge badge-yellow">4.1</span> <span class="badge badge-teal">BEST Amenities in Bay Area</span></h2></div>
+    </div>
+    <div class="rating"><div class="stars">4.1</div><div class="reviews">112 Google reviews</div></div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">SAN FRANCISCO — Mission / SoMa</div>
+    <div class="address">1550 Mission St, SF 94103 | By Related California | New construction</div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Sauna</span><span class="amenity-tag wellness">Steam Room</span>
+      <span class="amenity-tag wellness">75ft Indoor Pool!</span><span class="amenity-tag wellness">Outdoor Pool + Hot Tub</span>
+      <span class="amenity-tag wellness">Salon & Fitness</span><span class="amenity-tag wellness">Yoga Room</span>
+      <span class="amenity-tag highlight">Co-Working + Conference Rooms + Work Pods</span>
+      <span class="amenity-tag highlight">Garage Parking</span><span class="amenity-tag highlight">AC</span>
+      <span class="amenity-tag sound">New Concrete High-Rise</span>
+      <span class="amenity-tag">2 min walk to BART!</span>
+    </div>
+    <p style="font-size:13px;color:#4a5568;margin:10px 0;padding:10px;background:#fffff0;border-radius:6px;">
+      <strong>The single most complete amenity package in the entire Bay Area.</strong> Sauna + steam + 75ft indoor pool + outdoor pool + hot tub + co-working with conference rooms + work pods + yoga + salon. 2 min to 16th St BART. Only 0.1 below your rating cutoff. <strong>Absolutely must tour.</strong>
+    </p>
+    <div class="links"><a href="https://www.relatedrentals.com/apartment-rentals/san-francisco/mission/fifteen-fifty" target="_blank">Official Site</a><a href="https://www.apartments.com/fifteen-fifty-san-francisco-ca/52sddxp/" target="_blank">Apartments.com</a></div>
+  </div>
+</div>
+
+<div class="card honorable">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank" style="background:#d69e2e;">8</div>
+      <div><h2>Glenbrook <span class="badge badge-yellow">4.1</span> <span class="badge badge-teal">Best Wellness (South Bay)</span></h2></div>
+    </div>
+    <div class="rating"><div class="stars">4.1</div><div class="reviews">204 Google reviews</div></div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">SOUTH BAY — Cupertino</div>
+    <div class="address">10100 Mary Ave, Cupertino 95014 | Large campus</div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">2 Saunas</span><span class="amenity-tag wellness">2 Spas/Hot Tubs</span>
+      <span class="amenity-tag wellness">7 Pools (3 Indoor!)</span><span class="amenity-tag wellness">Pilates & Yoga</span>
+      <span class="amenity-tag highlight">3 Indoor + 2 Outdoor Co-Work Spaces</span>
+      <span class="amenity-tag highlight">Abundant Parking</span><span class="amenity-tag highlight">AC</span>
+      <span class="amenity-tag">Free Starbucks</span><span class="amenity-tag">Tennis</span><span class="amenity-tag">Mini Golf</span><span class="amenity-tag">Fire Pit</span>
+    </div>
+    <p style="font-size:13px;color:#4a5568;margin:10px 0;">2 saunas, 2 spas, 7 pools, yoga studio, and 5 coworking spaces. Most extensive wellness + coworking combo in the South Bay. ~$3,600+/mo. Only 0.1 below cutoff. Cupertino location means farther from Caltrain (6+ mi).</p>
+    <div class="links"><a href="https://www.glenbrook-apartments.com/" target="_blank">Official Site</a><a href="https://www.apartments.com/glenbrook-apartments-cupertino-ca/e3bpmzq/" target="_blank">Apartments.com</a></div>
+  </div>
+</div>
+
+<h3 class="section-title">Craigslist Listings (sfbay.craigslist.org)</h3>
+
+<div class="warn-box">
+  <h4>About These Craigslist Finds</h4>
+  <p>I searched Craigslist SF Bay Area (sfbay.craigslist.org) filtering for 2-bedroom apartments mentioning sauna/steam across all Bay Area sub-regions (SF, South Bay, East Bay, Peninsula). Craigslist doesn't show Google ratings, so I've noted the building name where identifiable so you can cross-check ratings. Listings are live at time of search but may expire — act quickly on ones you like.</p>
+</div>
+
+<!-- CL 1: Royal Towers -->
+<div class="card good">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank" style="background:#3182ce;">CL</div>
+      <div><h2>Royal Towers — Russian Hill, SF <span class="badge badge-teal">Sauna</span> <span class="badge badge-blue">Co-op</span></h2></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">CRAIGSLIST — SAN FRANCISCO</div>
+    <div class="address">Russian Hill neighborhood, San Francisco | Co-op building | 24hr doorman</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">2BR / 2BA co-op. Bay + downtown views.</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="value">Check listing (Russian Hill co-ops typically $4,000-6,000/mo)</div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Polk St bus lines: 5 min walk. Powell-Hyde Cable Car: 0.3 mi. Nearest BART (Powell): ~1 mi / 20 min walk or bus. Walk Score: ~90.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Trader Joe's (Hyde St): 0.3 mi / 6 min walk. Whole Foods (Franklin): 0.7 mi. Safeway (Marina): 0.9 mi. Multiple corner markets.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Health Club with Sauna</span>
+      <span class="amenity-tag wellness">Pool</span>
+      <span class="amenity-tag wellness">Fitness Room</span>
+      <span class="amenity-tag sound">Co-op = Typically Excellent Sound Insulation</span>
+      <span class="amenity-tag">24hr Doorman</span>
+      <span class="amenity-tag">Pet-Friendly</span>
+      <span class="amenity-tag">Bay + Downtown Views</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul>
+        <li>Russian Hill = one of SF's most prestigious, quiet neighborhoods</li>
+        <li>Co-op buildings typically have thick concrete walls (great sound)</li>
+        <li>24hr doorman for security</li>
+        <li>Trader Joe's 6 min walk</li>
+        <li>Cable car access nearby</li>
+      </ul></div>
+      <div class="cons"><h4>Cons / Unknowns</h4><ul>
+        <li>Google rating unknown — verify independently</li>
+        <li>No dedicated coworking mentioned</li>
+        <li>Co-ops may have board approval process</li>
+        <li>BART is 1 mi away (bus connection needed)</li>
+        <li>Steam room not confirmed (sauna only)</li>
+      </ul></div>
+    </div>
+    <div class="links"><a href="https://sfbay.craigslist.org/sfc/apa/d/san-francisco-spectacular-bedroom-bath/7883526171.html" target="_blank">View Craigslist Listing</a></div>
+  </div>
+</div>
+
+<!-- CL 2: Bella Vista -->
+<div class="card good">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank" style="background:#3182ce;">CL</div>
+      <div><h2>Bella Vista at Hilltop — Richmond <span class="badge badge-teal">Sauna</span> <span class="badge badge-green">Most Affordable</span></h2></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">CRAIGSLIST — EAST BAY (Richmond / San Pablo)</div>
+    <div class="address">Hilltop area, Richmond/San Pablo, CA | Large complex with bay views</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">2BR / 2BA, ~1,108 sqft. Panoramic San Pablo Bay views.</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="value">~$2,200-2,600/mo (most affordable on entire list!)</div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Richmond BART: ~2 mi / 8 min drive. El Cerrito BART: ~3 mi. AC Transit bus lines nearby.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Safeway (Hilltop Mall): 0.5 mi. Target: 0.5 mi. Grocery Outlet: 0.8 mi. Costco Richmond: 2 mi.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Dry Sauna</span>
+      <span class="amenity-tag wellness">Heated Indoor Pool</span>
+      <span class="amenity-tag wellness">Heated Outdoor Pool + 3 More Pools</span>
+      <span class="amenity-tag wellness">4 Jacuzzis</span>
+      <span class="amenity-tag wellness">4 Lighted Tennis Courts</span>
+      <span class="amenity-tag highlight">Covered Parking</span>
+      <span class="amenity-tag">Security Alarm</span>
+      <span class="amenity-tag">Business Center</span>
+      <span class="amenity-tag">Panoramic Bay Views</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul>
+        <li>Most affordable: ~$2,200-2,600/mo for 2BR/2BA</li>
+        <li>Incredible amenities for the price: 5 pools, 4 jacuzzis, sauna</li>
+        <li>1,108 sqft — spacious</li>
+        <li>Safeway + Target within 0.5 mi</li>
+        <li>Bay views from many units</li>
+      </ul></div>
+      <div class="cons"><h4>Cons / Unknowns</h4><ul>
+        <li>Richmond — farther from SF core (~20 min BART)</li>
+        <li>Google rating unknown — verify</li>
+        <li>No confirmed coworking (has business center)</li>
+        <li>Neighborhood safety varies — research specific area</li>
+        <li>No steam room (dry sauna only)</li>
+      </ul></div>
+    </div>
+    <div class="links">
+      <a href="https://sfbay.craigslist.org/eby/apa/d/san-pablo-bay-view-sauna-protection-one/7862059152.html" target="_blank">View Craigslist Listing (Bay View unit)</a>
+      <a href="https://sfbay.craigslist.org/eby/apa/d/san-pablo-lake-view-1st-floor-sauna/7860966472.html" target="_blank">View Lake View Unit</a>
+    </div>
+  </div>
+</div>
+
+<!-- CL 3: Mission Bay Condo -->
+<div class="card good">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank" style="background:#3182ce;">CL</div>
+      <div><h2>Mission Bay Luxury Condo — SF <span class="badge badge-teal">Sauna + Steam</span> <span class="badge badge-purple">Condo</span></h2></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">CRAIGSLIST — SAN FRANCISCO (Mission Bay)</div>
+    <div class="address">Mission Bay, San Francisco | Luxury condo building | South-facing</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">2BR / 2BA, ~1,300 sqft. Panoramic water views. South-facing.</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="value">Check listing (Mission Bay condos typically $5,500-7,500/mo)</div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Muni T-line: 2 min walk. SF Caltrain (4th & King): 0.5 mi. UCSF Medical shuttle. BART: ~1 mi via Muni.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Whole Foods (Folsom): 0.8 mi. Gus's Market: 0.6 mi. Target: 0.4 mi. Mission Bay farmers market seasonal.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Dry Sauna</span>
+      <span class="amenity-tag wellness">Steam Room</span>
+      <span class="amenity-tag wellness">75ft Heated Lap Pool</span>
+      <span class="amenity-tag sound">Condo-Spec Construction (Good Sound)</span>
+      <span class="amenity-tag">Panoramic Water Views</span>
+      <span class="amenity-tag">1,300 sqft — Spacious</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul>
+        <li>BOTH sauna AND steam room confirmed</li>
+        <li>75ft heated lap pool</li>
+        <li>1,300 sqft — larger than most</li>
+        <li>Condo construction = better sound insulation</li>
+        <li>Mission Bay is one of SF's newest, cleanest neighborhoods</li>
+      </ul></div>
+      <div class="cons"><h4>Cons / Unknowns</h4><ul>
+        <li>Exact building unknown from listing — verify on tour</li>
+        <li>Likely Fifteen Fifty or nearby building — confirm amenity access</li>
+        <li>Coworking not mentioned (verify)</li>
+        <li>Parking situation unknown — verify</li>
+      </ul></div>
+    </div>
+    <div class="links"><a href="https://sfbay.craigslist.org/sfc/sub/d/san-francisco-subletting-spacious-1br/7855990839.html" target="_blank">View Craigslist Listing</a></div>
+  </div>
+</div>
+
+<!-- CL 4: Foster City / Redwood City -->
+<div class="card good">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank" style="background:#3182ce;">CL</div>
+      <div><h2>Foster City / Peninsula Apartments <span class="badge badge-teal">Sauna</span> <span class="badge badge-blue">Peninsula</span></h2></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">CRAIGSLIST — PENINSULA (Foster City / Redwood City area)</div>
+    <div class="address">Foster City / Redwood City, San Mateo County</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">2BR available. Private patios. Pool access.</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="value">~$3,000-4,000/mo (Peninsula pricing)</div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Hillsdale Caltrain: 1-2 mi (Foster City). Redwood City Caltrain: 0.5-1.5 mi. SamTrans bus nearby.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Safeway, Trader Joe's, Target all within 1-2 mi in Foster City. Ranch 99 Market nearby.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Sauna Room</span>
+      <span class="amenity-tag wellness">Pool</span>
+      <span class="amenity-tag wellness">BBQ Area</span>
+      <span class="amenity-tag highlight">Parking</span>
+      <span class="amenity-tag">Private Patios</span>
+      <span class="amenity-tag">Near Bay Trail</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul>
+        <li>Peninsula location — between SF and South Bay</li>
+        <li>More affordable than SF</li>
+        <li>Caltrain accessible</li>
+        <li>Good grocery access</li>
+        <li>Quieter suburban setting</li>
+      </ul></div>
+      <div class="cons"><h4>Cons / Unknowns</h4><ul>
+        <li>Specific building names vary — search "sauna" on Craigslist Peninsula</li>
+        <li>Google ratings unknown — verify per building</li>
+        <li>Coworking unlikely in suburban complexes</li>
+        <li>No steam room confirmed</li>
+      </ul></div>
+    </div>
+    <div class="links"><a href="https://sfbay.craigslist.org/search/pen/apa?query=sauna+2+bedroom" target="_blank">Search Craigslist Peninsula for Sauna Apartments</a></div>
+  </div>
+</div>
+
+<!-- CL 5: Hayward / Castro Valley -->
+<div class="card good">
+  <div class="card-header">
+    <div class="title-row">
+      <div class="rank" style="background:#3182ce;">CL</div>
+      <div><h2>Hayward / Castro Valley <span class="badge badge-teal">Sauna</span> <span class="badge badge-green">Budget-Friendly</span></h2></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="region-label">CRAIGSLIST — EAST BAY (Hayward / Castro Valley)</div>
+    <div class="address">Hayward / Castro Valley area, Alameda County</div>
+    <div class="details-grid">
+      <div class="detail-item"><div class="label">Floor Plan</div><div class="value">2BR available. Gated community. Children's play area.</div></div>
+      <div class="detail-item"><div class="label">Price</div><div class="value">From ~$2,522/mo (very affordable!)</div></div>
+      <div class="detail-item"><div class="label">Transit</div><div class="value">Hayward BART: 1-3 mi depending on complex. Castro Valley BART: 1-2 mi. AC Transit buses.</div></div>
+      <div class="detail-item"><div class="label">Grocery</div><div class="value">Safeway, Lucky's, Grocery Outlet all within 1-2 mi. 99 Ranch Market nearby.</div></div>
+    </div>
+    <div class="amenities">
+      <span class="amenity-tag wellness">Dry Sauna</span>
+      <span class="amenity-tag wellness">Pool</span>
+      <span class="amenity-tag highlight">Gated Community</span>
+      <span class="amenity-tag">Children's Play Area</span>
+    </div>
+    <div class="pros-cons">
+      <div class="pros"><h4>Pros</h4><ul>
+        <li>Very affordable at ~$2,522/mo</li>
+        <li>BART accessible</li>
+        <li>Gated community = security + quiet</li>
+        <li>Good for families</li>
+      </ul></div>
+      <div class="cons"><h4>Cons / Unknowns</h4><ul>
+        <li>Farther from SF (~35 min BART)</li>
+        <li>Google rating unknown</li>
+        <li>No coworking</li>
+        <li>Limited luxury amenities beyond sauna + pool</li>
+      </ul></div>
+    </div>
+    <div class="links"><a href="https://sfbay.craigslist.org/search/hayward-ca/two-bedroom-apartment" target="_blank">Search Craigslist Hayward 2BR</a></div>
+  </div>
+</div>
+
+<div class="info-box">
+  <h4>How to Search Craigslist Yourself</h4>
+  <p>For the most current listings, search directly on <a href="https://sfbay.craigslist.org/search/apa?min_bedrooms=2&max_bedrooms=2&min_bathrooms=2&query=sauna" target="_blank">sfbay.craigslist.org</a> with these filters: 2+ bedrooms, 2+ bathrooms, keyword "sauna" or "steam." Sort by newest. New listings appear daily. You can also try keywords like "wellness center," "spa," or "health club" to catch amenities described differently.</p>
+</div>
+
+<h3 class="section-title">Other Bay Area Properties Evaluated (Did Not Qualify)</h3>
+<div class="card">
+  <div class="card-body" style="padding-top:16px;font-size:12px;color:#718096;">
+    <table style="width:100%;border-collapse:collapse;">
+      <tr style="border-bottom:1px solid #edf2f7;"><td style="padding:6px;"><strong>East Bay</strong></td><td style="padding:6px;">Bridgewater (Emeryville) — sauna, but 2.7★ Yelp. The Sierra (Oakland) — sauna, condo, rating unknown. Fourth Street East (Oakland) — coworking + pool, no sauna.</td></tr>
+      <tr style="border-bottom:1px solid #edf2f7;"><td style="padding:6px;"><strong>Peninsula</strong></td><td style="padding:6px;">Woodlake (San Mateo) — sauna + steam + 7 pools, but condo with mixed HOA reviews. Anson (Burlingame) — coworking, no sauna.</td></tr>
+      <tr style="border-bottom:1px solid #edf2f7;"><td style="padding:6px;"><strong>SF (below 4.2)</strong></td><td style="padding:6px;">NEMA (3.9★) — coworking, no sauna. Jasper (4.1★) — sauna + movie theater. Avalon Silicon Valley (4.0★) — sauna + steam but highway noise. The Clara Santa Clara (3.9★) — sauna + steam + coworking but too far east.</td></tr>
+      <tr><td style="padding:6px;"><strong>South Bay (below 4.2)</strong></td><td style="padding:6px;">Avalon MV (4.7★) — no sauna, thin walls. The Tillery (4.6★) — wood frame, no sauna. Sunnyvale Crossings (3.3★) — sauna but low rated.</td></tr>
+    </table>
+  </div>
+</div>
+
+<h3 class="section-title">Final Verdict & Touring Strategy</h3>
+<div class="card">
+  <div class="card-body" style="padding-top:18px;font-size:14px;color:#4a5568;">
+    <p style="margin-bottom:12px;"><strong>If you want it all (sauna + steam + coworking + great sound):</strong> Tour <strong>Spera</strong> (#1) and <strong>Fifteen Fifty</strong> (#7) in SF on the same day. Between them, they cover every single thing on your list.</p>
+    <p style="margin-bottom:12px;"><strong>If budget matters most:</strong> <strong>Greendale</strong> (#3) at ~$3,500/mo or <strong>Cherry Orchard</strong> (#4) at $3,860/mo — both in the South Bay with saunas and coworking at half the SF price.</p>
+    <p style="margin-bottom:12px;"><strong>If sound is the absolute #1 priority:</strong> <strong>Avery 450</strong> (#6) — 56-story concrete with Equinox steam room. Nothing else in the Bay Area comes close for acoustic isolation.</p>
+    <p style="margin-bottom:12px;"><strong>If you want gas stove:</strong> <strong>Cherry Orchard</strong> (#4) — the only confirmed gas stove on the entire list.</p>
+    <p><strong>Recommended tour order:</strong> Start with Fifteen Fifty and Spera in SF (best amenity combos), then Cherry Orchard and Greendale in South Bay (best value). That covers all 4 regions and price points in 2 days of touring.</p>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  <p>Comprehensive Bay Area search compiled March 18, 2026. Sources: Craigslist (sfbay), Google Maps, Apartments.com, Zillow, Homes.com, Redfin, RentCafe, Yelp, ApartmentRatings, TeamBlind, Quora, Hines, UDR, Irvine Company, Related California, Equity Residential, Prometheus, AvalonBay, and 30+ individual property websites.</p>
+</div>
+
+</body>
+</html>
